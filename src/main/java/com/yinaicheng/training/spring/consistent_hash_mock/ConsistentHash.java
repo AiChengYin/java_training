@@ -2,9 +2,6 @@ package com.yinaicheng.training.spring.consistent_hash_mock;
 import java.util.SortedMap;
 import java.util.TreeMap;
 /*
-六、真实应用场景（面试 / 实战必讲）
-
-你在日本 IT 面试里可以这样说 👇
 
 1️⃣ Redis 集群（Redis Cluster）
 
