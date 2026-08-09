@@ -37,6 +37,24 @@
             <version>4.7</version>
             <scope>test</scope>
         </dependency>
+        <!-- 引入 Spring 核心依赖，用于演示 Bean 生命周期 -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-context</artifactId>
+            <version>5.3.31</version>
+        </dependency>
+        <!-- JDK 9+ 需要手动引入 javax.annotation 以使用 @PostConstruct 和 @PreDestroy -->
+        <dependency>
+            <groupId>javax.annotation</groupId>
+            <artifactId>javax.annotation-api</artifactId>
+            <version>1.3.2</version>
+        </dependency>
+        <!-- 引入 OkHttp 用于演示 HTTP/1.1 和 HTTP/2 的底层区别 -->
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>okhttp</artifactId>
+            <version>3.14.9</version>
+        </dependency>
     </dependencies>
 
     <!--使用仓库的顺序，按照如下从前到后。具体配置说明参考https://meethigher.top/blog/2023/idea-proxy/ -->
